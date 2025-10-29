@@ -1,0 +1,29 @@
+Beneficis esperats d'un ERP?
+
+-Mejora en la toma de decisiones
+-evitar duplicidades
+-mayor escalablilidad
+-adaptar-se a las necessidades
+-control i trazabilidad
+-seguridad informativa
+-integracion con clientes i servidores
+- mejor capacidad operativa
+-mejor rentabilidad
+
+
+Desenvolupament a mida?
+GESISA s'ha especialitzat en el desenvolupament d'ERP per a PIMES, especialment, en el desenvolupament de programari de gestió adaptat a l'AS400, però també ha desenvolupat programari a mida adaptable a altres ERP com SAP, SAGE, Navision, Oracle…
+
+Sostenibilitat aplicacio/servei?
+
+-ahorro de papel: las empresas que processan transacciones con el sistema erp ahorran papel i contribuyen a la proteccion de los boques.
+-reducuir al minimo el consumo de recursos: un sistema erp puede reducir el consumo con una planificacion inteligente de la produccion.
+-actualizado donde quiera que este:
+-reducir el consumo de energia: erp modulares e integrados evitan almacenar datos redundantes,lo que contribuye al ahorro de energia.
+
+
+Customitzacio?
+
+la customizacion, tambien llamada personalizacion es uno de os topicos de mayor controversia en el software erp.
+Durante el processo de seleccion la mayor parte de las empresas implememtan la version estandar, 
+al profundizar en los detalles durante el ciclo de implementacion realizar una o mas customizaciones es inevitable.
